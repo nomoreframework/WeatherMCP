@@ -1,0 +1,7 @@
+**/bin
+**/obj
+*.json
+*.log
+*set_env.sh
+!mcp.json
+

@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"weather-mcp-server": {
+			"url": "http://localhost:5000/",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
