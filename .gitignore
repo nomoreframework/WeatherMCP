@@ -3,5 +3,6 @@
 *.json
 *.log
 *set_env.sh
+*.txt
 !mcp.json
 
